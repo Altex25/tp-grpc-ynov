@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: order-service
+  grpc:
+    server:
+      port: ${ORDER_PORT:9093}
+      reflection:
+        enabled: true
+    client:
+      channel:
+        catalog:
+          target: ${CATALOG_ADDRESS:localhost:9091}
+        inventory:
+          target: ${INVENTORY_ADDRESS:localhost:9092}
+
+shop:
+  clients:
+    timeout: ${ORDER_CLIENT_TIMEOUT:2s}

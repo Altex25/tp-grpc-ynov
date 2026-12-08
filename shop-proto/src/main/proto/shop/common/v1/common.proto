@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package shop.common.v1;
+
+option java_multiple_files = true;
+option java_package = "com.ynov.shop.proto.common.v1";
+option java_outer_classname = "CommonProto";
+
+message Money {
+  int64 amount_cents = 1;
+  string currency = 2;
+}
+
+enum Category {
+  CATEGORY_UNSPECIFIED = 0;
+  CATEGORY_BOOK = 1;
+  CATEGORY_ELECTRONICS = 2;
+  CATEGORY_CLOTHING = 3;
+}

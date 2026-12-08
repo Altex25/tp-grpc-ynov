@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: catalog-service
+  grpc:
+    server:
+      port: ${CATALOG_PORT:9091}
+      reflection:
+        enabled: true
+
+catalog:
+  simulated-latency: ${CATALOG_SIMULATED_LATENCY:0s}
